@@ -24,8 +24,12 @@ Inspector areaからStyleを選択し、以下の4つを選べる。
 - Left detail
 - Subtitle
 
+アプリ起動時に最初に呼ばれるViewController  
+`insp5`の`Is Initial View Controller`にチェック。
+
 配列の要素の個数  
 `配列名.count`で取得。
 
 UILabelの表示文字列を変更  
 `UILabel.text = "hoge"`
+
